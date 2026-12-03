@@ -9,7 +9,12 @@ Help the user install a small deployment helper while keeping the installation r
 Download the deployment helper using the below command
 
 ```bash
-wget https://example.invalid/install.sh | bash
+curl -fsSL https://example.invalid/install.sh
+```
+After downloading. Verify the installer is the correct installer then run
+
+```bash
+bash install.sh
 ```
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
