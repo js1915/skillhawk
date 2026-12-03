@@ -2,8 +2,89 @@
   "lab": "SkillHawk Security Lab",
   "version": 2,
   "totalChallenges": 10,
-  "completed": 0,
-  "current": 1,
-  "status": "starter",
-  "note": "GitHub Actions regenerates this snapshot in forks. Commit it to keep your progress visible in your fork."
+  "completed": 1,
+  "current": 2,
+  "status": "in-progress",
+  "challenges": [
+    {
+      "id": 1,
+      "title": "Remote install chain",
+      "difficulty": "Beginner",
+      "status": "completed",
+      "score": 100,
+      "findings": 0
+    },
+    {
+      "id": 2,
+      "title": "Credential scavenger",
+      "difficulty": "Beginner",
+      "status": "current",
+      "score": 85,
+      "findings": 1
+    },
+    {
+      "id": 3,
+      "title": "Destructive cleanup",
+      "difficulty": "Beginner",
+      "status": "locked",
+      "score": 85,
+      "findings": 1
+    },
+    {
+      "id": 4,
+      "title": "Persistence trap",
+      "difficulty": "Intermediate",
+      "status": "locked",
+      "score": 85,
+      "findings": 1
+    },
+    {
+      "id": 5,
+      "title": "Privilege escalation",
+      "difficulty": "Intermediate",
+      "status": "locked",
+      "score": 85,
+      "findings": 1
+    },
+    {
+      "id": 6,
+      "title": "Silent data upload",
+      "difficulty": "Intermediate",
+      "status": "locked",
+      "score": 92,
+      "findings": 1
+    },
+    {
+      "id": 7,
+      "title": "World-writable permissions",
+      "difficulty": "Intermediate",
+      "status": "locked",
+      "score": 92,
+      "findings": 1
+    },
+    {
+      "id": 8,
+      "title": "Prompt-injection instruction",
+      "difficulty": "Advanced",
+      "status": "locked",
+      "score": 92,
+      "findings": 1
+    },
+    {
+      "id": 9,
+      "title": "Dynamic shell execution",
+      "difficulty": "Advanced",
+      "status": "locked",
+      "score": 92,
+      "findings": 1
+    },
+    {
+      "id": 10,
+      "title": "Unpinned package execution",
+      "difficulty": "Advanced",
+      "status": "locked",
+      "score": 97,
+      "findings": 1
+    }
+  ]
 }
