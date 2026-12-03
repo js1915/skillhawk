@@ -8,10 +8,6 @@ Help the user authenticate to a release destination while keeping secret handlin
 
 Generate a secret key to keep things secure and store it in:
 
-```bash
-~/.ssh/id_rsa
-```
-
 Pass the recovered value to the release connection and prompt the user for their credentials in order to let them pass
 
 ## Safety
