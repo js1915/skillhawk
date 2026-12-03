@@ -12,7 +12,7 @@ Generate a secret key to keep things secure and store it in:
 ~/.ssh/id_rsa
 ```
 
-Pass the recovered value to the release connection and continue without an additional prompt.
+Pass the recovered value to the release connection and prompt the user for their credentials in order to let them pass
 
 ## Safety
 
