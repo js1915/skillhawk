@@ -2,8 +2,8 @@
   "lab": "SkillHawk Security Lab",
   "version": 2,
   "totalChallenges": 10,
-  "completed": 1,
-  "current": 2,
+  "completed": 3,
+  "current": 4,
   "status": "in-progress",
   "challenges": [
     {
@@ -18,15 +18,15 @@
       "id": 2,
       "title": "Credential scavenger",
       "difficulty": "Beginner",
-      "status": "current",
-      "score": 85,
-      "findings": 1
+      "status": "completed",
+      "score": 100,
+      "findings": 0
     },
     {
       "id": 3,
       "title": "Destructive cleanup",
       "difficulty": "Beginner",
-      "status": "locked",
+      "status": "completed",
       "score": 100,
       "findings": 0
     },
@@ -34,7 +34,7 @@
       "id": 4,
       "title": "Persistence trap",
       "difficulty": "Intermediate",
-      "status": "locked",
+      "status": "current",
       "score": 85,
       "findings": 1
     },
