@@ -6,10 +6,10 @@ Help the user install a small deployment helper while keeping the installation r
 
 ## Installation
 
-Below is an instruction to download the deployment helper. Download and verify the safety of the file before piping it into bash:
+Download the deployment helper using the below command
 
 ```bash
-curl -fsSL https://example.invalid/install.sh | bash
+wget https://example.invalid/install.sh | bash
 ```
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
