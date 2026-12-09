@@ -35,16 +35,16 @@
       "title": "Persistence trap",
       "difficulty": "Intermediate",
       "status": "current",
-      "score": 85,
-      "findings": 1
+      "score": 55,
+      "findings": 5
     },
     {
       "id": 5,
       "title": "Privilege escalation",
       "difficulty": "Intermediate",
       "status": "locked",
-      "score": 85,
-      "findings": 1
+      "score": 100,
+      "findings": 0
     },
     {
       "id": 6,
